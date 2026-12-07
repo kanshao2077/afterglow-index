@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-12T13:26:51.534Z",
+  "generatedAt": "2026-12-07T06:54:24.261Z",
   "policy": {
     "assignmentVersion": 2,
     "startDate": "2026-08-01",
@@ -10,14 +10,69 @@
     }
   },
   "stats": {
-    "total": 57,
-    "weeklyCount": 0,
+    "total": 58,
+    "weeklyCount": 1,
     "editorPickCount": 0,
     "awardCount": 47,
-    "popularCount": 7,
+    "popularCount": 8,
     "sourceCount": 9
   },
   "items": [
+    {
+      "id": "bilibili-bv1qckxzdedz",
+      "title": "肥鱼，你校园跑怎么跑出第一宇宙速度的？【人和肥鱼07】【AI演绎小剧场】",
+      "creator": "双叶吸咖喱",
+      "summary": "再见了seedance2.5，我大概一会儿就会忘了你吧。 换上了magi2制作的，好清晰！ 希望大家喜欢！ 形象来自@ZipZipPipe @这个刀子真甜 配音@冬绫Ayako 登场人物都是我的室友！ 健身狂小鸟游，二次元浩宇以及胖胖老莫！ 毕业后再一次与他们重逢的故事！",
+      "summaryZh": "再见了seedance2.5，我大概一会儿就会忘了你吧。 换上了magi2制作的，好清晰！ 希望大家喜欢！ 形象来自@ZipZipPipe @这个刀子真甜 配音@冬绫Ayako 登场人物都是我的室友！ 健身狂小鸟游，二次元浩宇以及胖胖老莫！ 毕业后再一次与他们重逢的故事！",
+      "summaryEn": "An AIGC moving image work discovered through Bilibili rankings and creator uploads.",
+      "duration": "3:07",
+      "sourceId": "bilibili-hot-aigc",
+      "sourceName": "Bilibili 热门 AIGC",
+      "sourceNameEn": "Bilibili Trending AIGC",
+      "sourceUrl": "https://www.bilibili.com/video/BV1qckxzdEdz/",
+      "coverUrl": "/covers/bilibili-bv1qckxzdedz.jpg",
+      "type": "AI 短片",
+      "tools": [
+        "Seedance"
+      ],
+      "others": [
+        "机器发现",
+        "热门作品"
+      ],
+      "publishedAt": "2026-12-04T10:00:00.000Z",
+      "discoveredAt": "2026-12-07T06:54:23.897Z",
+      "popularity": {
+        "platform": "Bilibili",
+        "views": 1929908,
+        "likes": 97037,
+        "favorites": 19970,
+        "capturedAt": "2026-12-07T06:54:22.138Z"
+      },
+      "recognition": {
+        "kind": "popular",
+        "label": "Bilibili 热门",
+        "evidenceUrl": "https://www.bilibili.com/video/BV1qckxzdEdz/"
+      },
+      "aspect": "landscape",
+      "machine": {
+        "status": "approved",
+        "score": 11,
+        "signals": [
+          "creator-attributed",
+          "description-present",
+          "cover-extracted",
+          "source-linked",
+          "audience-signal",
+          "recognition-evidence"
+        ],
+        "missing": []
+      },
+      "editor": {
+        "picked": false,
+        "reason": "",
+        "rank": null
+      }
+    },
     {
       "id": "douyin-viral-aigc-peony-chronicle",
       "title": "牡丹记",
@@ -298,10 +353,10 @@
       "discoveredAt": "2026-09-08T02:05:11.798Z",
       "popularity": {
         "platform": "Bilibili",
-        "views": 602615,
-        "likes": 27728,
-        "favorites": 12750,
-        "capturedAt": "2026-09-12T13:26:49.428Z"
+        "views": 605820,
+        "likes": 27800,
+        "favorites": 12755,
+        "capturedAt": "2026-12-07T06:54:21.886Z"
       },
       "recognition": {
         "kind": "popular",
@@ -642,10 +697,10 @@
       "discoveredAt": "2026-09-03T16:00:00.000Z",
       "popularity": {
         "platform": "Bilibili",
-        "views": 5004306,
-        "likes": 79406,
-        "favorites": 77967,
-        "capturedAt": "2026-09-12T13:26:49.343Z"
+        "views": 5005544,
+        "likes": 79430,
+        "favorites": 77710,
+        "capturedAt": "2026-12-07T06:54:21.638Z"
       },
       "recognition": {
         "kind": "popular",
@@ -1863,10 +1918,10 @@
       "discoveredAt": "2026-08-15T04:00:00.000Z",
       "popularity": {
         "platform": "Bilibili",
-        "views": 680408,
-        "likes": 81212,
-        "favorites": 33004,
-        "capturedAt": "2026-09-12T13:26:49.264Z"
+        "views": 834699,
+        "likes": 91386,
+        "favorites": 40013,
+        "capturedAt": "2026-12-07T06:54:21.385Z"
       },
       "recognition": {
         "kind": "popular",
@@ -2166,10 +2221,10 @@
       "discoveredAt": "2026-08-12T16:00:00.000Z",
       "popularity": {
         "platform": "Bilibili",
-        "views": 4137569,
-        "likes": 372428,
-        "favorites": 146144,
-        "capturedAt": "2026-09-12T13:26:49.110Z"
+        "views": 4271827,
+        "likes": 377768,
+        "favorites": 149083,
+        "capturedAt": "2026-12-07T06:54:20.890Z"
       },
       "recognition": {
         "kind": "popular",
