@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-12T13:26:51.534Z",
+  "generatedAt": "2026-12-14T13:01:39.049Z",
   "policy": {
     "assignmentVersion": 2,
     "startDate": "2026-08-01",
@@ -298,10 +298,10 @@
       "discoveredAt": "2026-09-08T02:05:11.798Z",
       "popularity": {
         "platform": "Bilibili",
-        "views": 602615,
-        "likes": 27728,
-        "favorites": 12750,
-        "capturedAt": "2026-09-12T13:26:49.428Z"
+        "views": 605993,
+        "likes": 27802,
+        "favorites": 12748,
+        "capturedAt": "2026-12-14T13:01:37.204Z"
       },
       "recognition": {
         "kind": "popular",
@@ -642,10 +642,10 @@
       "discoveredAt": "2026-09-03T16:00:00.000Z",
       "popularity": {
         "platform": "Bilibili",
-        "views": 5004306,
-        "likes": 79406,
-        "favorites": 77967,
-        "capturedAt": "2026-09-12T13:26:49.343Z"
+        "views": 5005727,
+        "likes": 79440,
+        "favorites": 77693,
+        "capturedAt": "2026-12-14T13:01:36.950Z"
       },
       "recognition": {
         "kind": "popular",
@@ -1863,10 +1863,10 @@
       "discoveredAt": "2026-08-15T04:00:00.000Z",
       "popularity": {
         "platform": "Bilibili",
-        "views": 680408,
-        "likes": 81212,
-        "favorites": 33004,
-        "capturedAt": "2026-09-12T13:26:49.264Z"
+        "views": 842006,
+        "likes": 91850,
+        "favorites": 40363,
+        "capturedAt": "2026-12-14T13:01:36.687Z"
       },
       "recognition": {
         "kind": "popular",
@@ -2166,10 +2166,10 @@
       "discoveredAt": "2026-08-12T16:00:00.000Z",
       "popularity": {
         "platform": "Bilibili",
-        "views": 4137569,
-        "likes": 372428,
-        "favorites": 146144,
-        "capturedAt": "2026-09-12T13:26:49.110Z"
+        "views": 4277385,
+        "likes": 377946,
+        "favorites": 149171,
+        "capturedAt": "2026-12-14T13:01:36.131Z"
       },
       "recognition": {
         "kind": "popular",
